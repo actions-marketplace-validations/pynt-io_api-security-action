@@ -305,4 +305,4 @@ For issues, questions, or feature requests, please contact Pynt support or visit
 
 ## License
 
-[Add your license here]
+This GitHub Action is licensed under the MIT License.
